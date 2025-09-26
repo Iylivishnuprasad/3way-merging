@@ -1,2 +1,6 @@
 podiufhcnx
+<<<<<<< HEAD
 ;lofiuhdkwldi
+=======
+dhuisolxj
+>>>>>>> feature1
