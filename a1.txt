@@ -1,6 +1,10 @@
 podiufhcnx
 <<<<<<< HEAD
+<<<<<<< HEAD
 oiughvncmko09iu
 =======
 dhuisolxj
 >>>>>>> feature1
+=======
+;lofiuhdkwldi
+>>>>>>> feature2

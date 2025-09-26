@@ -1,3 +1,7 @@
 sodifuh
 kjfdklspo
+<<<<<<< HEAD
 kdjfhcxk
+=======
+kjfmdslodi
+>>>>>>> feature2
