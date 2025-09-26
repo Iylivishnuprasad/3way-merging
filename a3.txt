@@ -1,2 +1,7 @@
+<<<<<<< HEAD
 odpoiuhsbnxjcu
 odifuvh
+=======
+poiuhsbnxjcu
+dkiujckl
+>>>>>>> feature-1a

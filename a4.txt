@@ -1,2 +1,6 @@
 pwodiuchbj
+<<<<<<< HEAD
 sdiuhvcbn
+=======
+kjhvncmxklo
+>>>>>>> feature-1a
